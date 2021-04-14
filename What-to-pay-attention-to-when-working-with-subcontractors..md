@@ -1,0 +1,18 @@
+
+Moving tasks outside the corporate structure has many advantages. It is often more optimal to outsource a project than to keep a specialized cell inside the company. Going through the recruitment process and providing them with a constant resource of tasks. The narrower the specialization of a given project, the more beneficial it may be to outsource it. The market share of subcontractors has been growing steadily for many years. Whether we like it or not, we have to get used to this form of cooperation, because almost no large company can exist without constant cooperation with subcontractors. Below are some of the most important issues that should be considered when choosing and then during cooperation:
+
+## Communication
+ It's hard to imagine anything else in the first place other than communication. If the company responds to e-mails regularly, there are people who can be reached without difficulty, make an appointment, and the cooperation should be good. Even if problems do arise, they can likely be resolved quickly. When working over longer distances, it is also worth paying attention to time zones. If we are communicating intensively, and it is the middle of the night on the other side, we will not receive replies to all e-mails until the next day. This type of communication slippage can ultimately extend the project significantly. Especially if the detailed specification of the project has to be developed as the work progresses.
+
+## A small probing order 
+ For starters, instead of immediately throwing yourself into the deep water and ordering a company to carry out a project worth hundreds of thousands of zlotys or even millions. It is better to outsource one or more small projects to be implemented. Pay attention to the quality of communication, the level of cooperation. The attitude of the subcontractor to the project. It provides a good foundation for further cooperation. Companies learn from each other, work out foundations that will pay off with larger orders. Here, too, it is possible to quickly spot any shortcomings and potential problems. It may turn out that the subcontractor is completely irresponsible and it is better to find out about it before signing a large, long-term contract with him.
+
+
+
+## Clear rules 
+In order to avoid surprise, additional costs or even breaking the contract, the scope of work should be specified in detail. Make sure the scope is understood and agreed by all parties. Determine who will be responsible for individual elements of the project on both sides, not only for the subcontractor. Here, too, it is worth ensuring that we provide the subcontractor with all the information and tools that he can expect from us, on time and as agreed.
+
+## Dedicated contact persons 
+ Yes in your company as well as at the subcontractor. The specific people through whom all messages of both companies go will be the best source of knowledge and will ensure the clarity of communication. When the project is very extensive (requires many specialists from various fields), you should try to ensure that the number of people dedicated to communication is not too large, and that the rules are clear. It cannot happen that an employee subordinate to us subcontracts a task that is contrary to the task ordered by another employee or the project manager.
+
+Find your expert here: [Freelance developer Brighton](https://johnkavanagh.co.uk/)
