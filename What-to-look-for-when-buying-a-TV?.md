@@ -21,4 +21,4 @@ Modern TVs use a variety of backlight technologies. Many models use OLED. This t
 Additional functions
 When buying a TV set, it is also worth paying attention to additional functions, such as SMART TV, which allows you to connect the device to the Internet wirelessly or wired. Thanks to this, the TV becomes a kind of a monitor that allows you to use the network and various applications. You can even find artificial intelligence TVs in stores.
 
-Find more information here: `[https://productz.com/en/tvs/c/48](https://productz.com/en/tvs/c/48)`
+Find more information here: [https://productz.com/en/tvs/c/48](https://productz.com/en/tvs/c/48)
