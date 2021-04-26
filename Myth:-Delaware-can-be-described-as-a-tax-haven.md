@@ -1,0 +1,10 @@
+
+Fact: This opinion is due to the fact that Delaware LLC companies are not taxable if their income is from outside the United States. In no case, however, can the US state of Delaware be compared to a tax haven like the Cayman Islands, for example. First of all - companies established in Delaware are subject to American tax regulations. The US Treasury Department and other state authorities work intensively against unfair business practices, such as money laundering. To this end, the state of Delaware works with federal and international regulatory agencies.
+
+Myth: In Delaware, business owners and directors can be completely anonymous and discreet
+Fact: In the United States, information about business owners, their partners, and other decision-makers is collected by various tax authorities, such as the US Internal Revenue Service. Delaware, and most US states, require disclosure of the names and addresses of individuals holding directorships in the company. In the case of Delaware, this is the responsibility of the Delaware Division of Revenue. Information is collected in a variety of ways, mainly through requests for tax identification numbers, the company's annual tax returns and its financial statements.
+
+See also: Types of companies and companies in the state of Delaware (USA)
+The state of Delaware also requires that any incorporated companies (including LLCs) provide direct contact with their agents. This gives US authorities the opportunity to obtain a name from the natural person representing the company. Legal mechanisms enable access to the books and records of economic entities of the state not only to law enforcement agencies, but also interested investors and their directors.
+
+Read more here [Registered Agent Service](https://llcformations.com/registered-agent-services/)
