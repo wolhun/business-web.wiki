@@ -14,7 +14,7 @@ We will disappoint you: there is no perfect mattress. I mean, it is - but for ev
 
 3. Do the "flat hand test". If you can easily put a flat hand between the surface of the mattress and your back and there is still a lot of space left, the mattress is probably too firm. If you cannot do this at all, then you are lying on a model that is too soft. The hand should fit perfectly into the space between the mattress and the loins.
 
-4. If you do not have the time and opportunity to go to the lounge with mattresses, you can use specially designed tools that will help you configure and choose the right mattress. It is also worth looking at them when you can spend more time choosing - they will allow you to determine your own needs and familiarize yourself with the individual options. One of the configurators can be found, for example, here: www.idealnyaterac.pl. It is also a good solution for those who, for various reasons, are looking for the best mattress on the Internet.
+4. If you do not have the time and opportunity to go to the lounge with mattresses, you can use specially designed tools that will help you configure and choose the right mattress. It is also worth looking at them when you can spend more time choosing - they will allow you to determine your own needs and familiarize yourself with the individual options.
 
 Find more information here: [https://www.sleepysexpress.com.au/](https://www.sleepysexpress.com.au/)
 
