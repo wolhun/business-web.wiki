@@ -13,14 +13,14 @@ And this site devotes employment opportunities in the private industry in South 
 
 
 This among the Finest Job Website covers the tasks of the Region in an Angle. If you would like to locate a government job in almost any location or any state in South Africa or at any significant city, then you've come to the ideal location. Since its supplied the Specific location of tasks like -
-[Eastern Cape vacancies](https://eastern-cape.nxtgovtjobs.com/)
-[Free state vacancies](https://free-state.nxtgovtjobs.com/)
-[Gauteng vacancies](https://gauteng.nxtgovtjobs.com/)
-[Limpopo vacancies](https://limpopo.nxtgovtjobs.com/)
-[Kwazulu Natal vacancies](https://kwazulu-natal.nxtgovtjobs.com/)
-[Mpumalanga vacancies](https://mpumalanga.nxtgovtjobs.com/)
-[Northern cape vacancies](https://northern-cape.nxtgovtjobs.com/)
-[Northwest vacancies](https://north-west.nxtgovtjobs.com/)
-[Western Cape vacancies](https://western-cape.nxtgovtjobs.com/)
+* [Eastern Cape vacancies](https://eastern-cape.nxtgovtjobs.com/)
+* [Free state vacancies](https://free-state.nxtgovtjobs.com/)
+* [Gauteng vacancies](https://gauteng.nxtgovtjobs.com/)
+* [Limpopo vacancies](https://limpopo.nxtgovtjobs.com/)
+* [Kwazulu Natal vacancies](https://kwazulu-natal.nxtgovtjobs.com/)
+* [Mpumalanga vacancies](https://mpumalanga.nxtgovtjobs.com/)
+* [Northern cape vacancies](https://northern-cape.nxtgovtjobs.com/)
+* [Northwest vacancies](https://north-west.nxtgovtjobs.com/)
+* [Western Cape vacancies](https://western-cape.nxtgovtjobs.com/)
 
 
